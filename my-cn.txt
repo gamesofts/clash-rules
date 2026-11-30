@@ -34,7 +34,6 @@ api.zwhzbj.com
 api2.qpft5.com
 apix.yyggames4jd.com
 artalk.weichen.ink
-asia.pool.ntp.org
 autblh.xiaooo.club
 b.lnk0.com
 backend.mytinyroutines.com
