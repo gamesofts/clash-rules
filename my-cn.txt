@@ -56,6 +56,7 @@ cmp.zh.cmbchina.com
 cmpassport.com
 cn-smp-device.apple.com
 cnzz.com
+conf.cpatrk.net
 cpro.baidustatic.com
 crs.fuxing360.com
 csm.jielixinxi.com
