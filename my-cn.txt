@@ -33,6 +33,7 @@ api.zwhzbj.com
 api2.qpft5.com
 apix.yyggames4jd.com
 artalk.weichen.ink
+atoken.m.taobao.com
 autblh.xiaooo.club
 b.lnk0.com
 backend.mytinyroutines.com
@@ -64,6 +65,7 @@ dbdesk-qiee03k0xrhbmn3a.supabase.mynocode.host
 demo.wizarpos.com
 dl02.gxcould.com
 doooly.com
+download.shmaas.cn
 easytomessage.com
 en.petfairasia.com
 entitlements-cdn-cn.edge-itunes-apple.com.akadns.net
