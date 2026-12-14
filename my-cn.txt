@@ -102,6 +102,7 @@ inland-media.lzgame.top
 ipinyou.com
 jf.jifenqy.com
 jf.yihaoxing888.com
+jh-gateway.haoxiny.com
 jic.talkingdata.com
 jpush.io
 jsccbcc.com
@@ -163,6 +164,7 @@ sdk.open.talk.getui.net
 sdk.open.talk.igexin.com
 sfjf.seaskysh.com
 shbnrj.com
+skycrane-oss.haoxiny.com
 snssdk.com
 sourl.co
 ssp.1rtb.com
