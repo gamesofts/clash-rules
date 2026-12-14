@@ -117,6 +117,7 @@ kwicdn.com
 lanjiemao.com
 lkuya.fjfyfghgygjk.live
 log.umsns.com
+lzm2018.top
 m.kejet.net
 magellan.alimama.com
 mall.cu-sc.com
@@ -130,7 +131,6 @@ mob.com
 mpcfg.fancydsp.com
 norglo.com
 notify-svc-main-r2.whinbrook.com
-nw4r00mipz.lzm2018.top
 nx-store-safe.nuanxinhm.com
 olocn.fun
 open-v1.cdyunzhanxinxi.com
@@ -221,12 +221,10 @@ www.xingxingyuan.net
 wx.hzdongcheng.net
 wx.sijiyoufu.com
 wxapp-ws.zwhzbj.com
-x6akneuc.lzm2018.top
 xfysystemcdn.peixunxuexiao.org
 yitong.com
 ynuf.aliapp.org
 yongdaapp-gateway.ve-link.com
 ys.haoniu2.com
 yumao.puata.info
-zh128.lzm2018.top
 # END AUTO-MYCN

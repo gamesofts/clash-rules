@@ -3,7 +3,7 @@
   "domains": {
     "1.mlj94.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "47.115.164.3"
@@ -14,7 +14,7 @@
     },
     "187509c.kt6th8f.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "203.107.112.191"
@@ -25,7 +25,7 @@
     },
     "1rtb.net": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "106.75.39.28",
@@ -39,7 +39,7 @@
     },
     "3835.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "112.126.28.142"
@@ -50,7 +50,7 @@
     },
     "51tyty.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "47.99.81.237"
@@ -61,7 +61,7 @@
     },
     "aaid.uyunad.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "124.237.49.173"
@@ -72,10 +72,10 @@
     },
     "acs-m.securityhg.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
-        "203.119.252.31"
+        "203.119.238.252"
       ],
       "countries": [
         "CN"
@@ -83,17 +83,17 @@
     },
     "ad-open2.fancydsp.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
-        "180.163.147.83",
-        "180.163.147.84",
-        "180.163.147.85",
-        "180.163.147.86",
-        "180.163.147.87",
-        "180.163.147.88",
-        "180.163.147.89",
-        "180.163.147.90"
+        "223.111.27.123",
+        "223.111.27.124",
+        "223.111.27.125",
+        "223.111.27.126",
+        "223.111.27.127",
+        "223.111.27.128",
+        "223.111.27.166",
+        "223.111.27.171"
       ],
       "countries": [
         "CN"
@@ -101,7 +101,7 @@
     },
     "adinall.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "180.184.25.113"
@@ -112,7 +112,7 @@
     },
     "admobile.top": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "118.31.220.173"
@@ -123,7 +123,7 @@
     },
     "adxvip.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "106.39.185.88"
@@ -132,9 +132,20 @@
         "CN"
       ]
     },
+    "aiagx4b3ufju3jb6.nexusedgeio.com": {
+      "failures": 0,
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
+      "last_result": "has_cn_ipv4",
+      "ips": [
+        "58.222.42.122"
+      ],
+      "countries": [
+        "CN"
+      ]
+    },
     "alipay.bdqimeng88.top": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "47.108.28.218"
@@ -145,7 +156,7 @@
     },
     "an.kejet.net": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "42.81.84.206"
@@ -156,7 +167,7 @@
     },
     "api.iflyjz.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "39.107.253.242"
@@ -167,7 +178,7 @@
     },
     "api.iflyrecorder.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "39.96.202.7",
@@ -179,7 +190,7 @@
     },
     "api.mijia.tech": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "120.92.65.5",
@@ -192,7 +203,7 @@
     },
     "api.ocpx.ydmob.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "36.140.148.42"
@@ -203,7 +214,7 @@
     },
     "api.sijiyoufu.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "47.100.122.233"
@@ -214,7 +225,7 @@
     },
     "api.talkingdata.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "101.126.17.230",
@@ -226,7 +237,7 @@
     },
     "api.tongjiniao.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "43.248.142.44",
@@ -238,7 +249,7 @@
     },
     "api.track.adworker.top": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "117.147.205.167"
@@ -249,7 +260,7 @@
     },
     "api.ychxing.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "106.52.223.167"
@@ -260,7 +271,7 @@
     },
     "api.zwhzbj.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "47.93.15.73"
@@ -271,10 +282,10 @@
     },
     "api2.qpft5.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
-        "118.253.172.134"
+        "175.12.98.105"
       ],
       "countries": [
         "CN"
@@ -282,7 +293,7 @@
     },
     "apix.yyggames4jd.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "116.196.84.92"
@@ -293,7 +304,7 @@
     },
     "artalk.weichen.ink": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "49.235.31.77"
@@ -302,9 +313,20 @@
         "CN"
       ]
     },
+    "atoken.m.taobao.com": {
+      "failures": 0,
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
+      "last_result": "has_cn_ipv4",
+      "ips": [
+        "36.143.252.49"
+      ],
+      "countries": [
+        "CN"
+      ]
+    },
     "autblh.xiaooo.club": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "139.196.255.125"
@@ -315,7 +337,7 @@
     },
     "b.lnk0.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "101.126.152.155",
@@ -327,7 +349,7 @@
     },
     "backend.mytinyroutines.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "118.178.35.76"
@@ -338,17 +360,11 @@
     },
     "bag-china.itunes-apple.com.akadns.net": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
-        "113.96.147.55",
-        "125.89.169.10",
-        "125.89.170.129",
-        "125.89.170.2",
-        "221.204.54.65",
-        "223.109.243.161",
-        "223.109.243.2",
-        "58.144.229.130"
+        "171.109.103.135",
+        "222.180.166.37"
       ],
       "countries": [
         "CN"
@@ -356,7 +372,7 @@
     },
     "bbcgcb.fjyuhjgygjk.live": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "45.117.11.42"
@@ -367,7 +383,7 @@
     },
     "bbcgcb.hdftrthjgygjk.live": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "45.117.11.42"
@@ -378,7 +394,7 @@
     },
     "bbcgf.fgfdyhjgygjk.live": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "45.117.11.42"
@@ -389,7 +405,7 @@
     },
     "beizi.biz": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "39.106.100.21"
@@ -400,7 +416,7 @@
     },
     "bianfuli.cfukeji.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "8.138.53.26"
@@ -411,7 +427,7 @@
     },
     "bulantegames.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "139.196.160.29"
@@ -422,7 +438,7 @@
     },
     "bv.brg0.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "101.126.152.155",
@@ -434,7 +450,7 @@
     },
     "bv.lnk0.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "101.126.152.155",
@@ -446,7 +462,7 @@
     },
     "bvmlt.top": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "47.93.126.89"
@@ -457,7 +473,7 @@
     },
     "c-ido.getui.net": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "115.227.15.102",
@@ -471,7 +487,7 @@
     },
     "cdn.1rtb.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "111.22.250.3",
@@ -479,7 +495,7 @@
         "113.96.147.52",
         "125.89.169.10",
         "125.89.169.193",
-        "125.89.170.2",
+        "125.89.170.5",
         "183.201.221.4",
         "218.92.226.3",
         "221.204.54.67"
@@ -490,19 +506,19 @@
     },
     "cdn.saierwh.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
-        "111.170.165.41",
-        "111.170.23.41",
-        "111.170.25.41",
+        "122.225.32.41",
+        "123.182.179.41",
+        "124.226.72.41",
+        "175.12.19.41",
         "175.12.90.41",
-        "42.101.56.41",
-        "42.81.31.41",
-        "49.67.74.41",
-        "58.216.61.41",
-        "58.222.20.41",
-        "60.188.66.41"
+        "183.131.185.41",
+        "183.60.227.41",
+        "218.94.231.41",
+        "222.73.144.41",
+        "27.128.217.41"
       ],
       "countries": [
         "CN"
@@ -510,7 +526,7 @@
     },
     "cjtzn.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "116.204.84.13"
@@ -521,7 +537,7 @@
     },
     "cloud.adse.cc": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "120.25.162.154"
@@ -532,7 +548,7 @@
     },
     "cmp.zh.cmbchina.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "116.7.243.186"
@@ -543,7 +559,7 @@
     },
     "cmpassport.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "112.33.110.15"
@@ -554,7 +570,7 @@
     },
     "cn-smp-device.apple.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "60.29.205.96"
@@ -565,7 +581,7 @@
     },
     "cnzz.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "59.82.60.44"
@@ -576,7 +592,7 @@
     },
     "conf.cpatrk.net": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "115.190.117.19",
@@ -588,7 +604,7 @@
     },
     "cpro.baidustatic.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "118.212.232.38"
@@ -599,7 +615,7 @@
     },
     "crs.fuxing360.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "39.107.196.201"
@@ -610,7 +626,7 @@
     },
     "csm.jielixinxi.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "81.71.101.168"
@@ -621,7 +637,7 @@
     },
     "datafinder-rabbit.meitustat.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "39.96.184.30",
@@ -633,7 +649,7 @@
     },
     "dbdesk-qiee03k0xrhbmn3a.supabase.mynocode.host": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "103.202.146.67",
@@ -645,7 +661,7 @@
     },
     "demo.wizarpos.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "121.41.35.98"
@@ -656,7 +672,7 @@
     },
     "dl02.gxcould.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "39.136.157.145",
@@ -678,7 +694,7 @@
     },
     "doooly.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "47.101.238.217"
@@ -687,9 +703,27 @@
         "CN"
       ]
     },
+    "download.shmaas.cn": {
+      "failures": 0,
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
+      "last_result": "has_cn_ipv4",
+      "ips": [
+        "120.39.201.14",
+        "120.39.201.15",
+        "120.39.201.16",
+        "120.39.201.17",
+        "120.39.201.18",
+        "120.39.201.19",
+        "120.39.201.20",
+        "120.39.201.21"
+      ],
+      "countries": [
+        "CN"
+      ]
+    },
     "easytomessage.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "1.92.70.140",
@@ -713,7 +747,7 @@
     },
     "en.petfairasia.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "121.46.194.12"
@@ -724,7 +758,7 @@
     },
     "entitlements-cdn-cn.edge-itunes-apple.com.akadns.net": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "111.1.56.66",
@@ -740,7 +774,7 @@
     },
     "fancyapi.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "47.94.92.251"
@@ -751,7 +785,7 @@
     },
     "fengkongcloud.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "49.233.125.100"
@@ -762,7 +796,7 @@
     },
     "fgtr.cxdyfgs.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "117.24.14.230"
@@ -773,7 +807,7 @@
     },
     "findersdk.yddop.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "14.103.34.144"
@@ -784,7 +818,7 @@
     },
     "fms.xcz.life": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "49.235.31.77"
@@ -795,7 +829,7 @@
     },
     "fpinit-apac-cn.edge-itunes-apple.com.akadns.net": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "111.1.56.66",
@@ -811,7 +845,7 @@
     },
     "gateway.houxueselect.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "116.205.76.163",
@@ -823,7 +857,7 @@
     },
     "gb.guangyouyou.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "112.124.14.211"
@@ -834,7 +868,7 @@
     },
     "gepush.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "183.136.220.61"
@@ -845,7 +879,7 @@
     },
     "getui.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "183.136.220.61"
@@ -856,7 +890,7 @@
     },
     "gomall.wegouer.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "1.194.217.10",
@@ -876,7 +910,7 @@
     },
     "growingio.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "117.50.14.167",
@@ -888,10 +922,10 @@
     },
     "gs-loc-cn.apple.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
-        "140.205.31.96"
+        "59.82.17.33"
       ],
       "countries": [
         "CN"
@@ -899,14 +933,12 @@
     },
     "gspe79-cn-ssl-ls-apple-com.v.aaplimg.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "125.89.169.195",
-        "125.89.169.3",
         "125.89.170.2",
-        "218.92.226.9",
-        "220.185.165.68"
+        "218.92.226.9"
       ],
       "countries": [
         "CN"
@@ -914,7 +946,7 @@
     },
     "gz-i.lcsignx.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "106.55.93.175"
@@ -925,19 +957,19 @@
     },
     "h5.nssqcn.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
-        "111.225.213.41",
-        "119.167.237.41",
-        "123.235.30.41",
-        "123.244.92.41",
-        "124.237.233.41",
-        "171.214.23.41",
+        "106.225.194.41",
+        "111.170.165.41",
+        "111.170.25.41",
+        "117.21.233.41",
         "175.12.90.41",
-        "183.60.227.41",
-        "60.188.80.41",
-        "61.147.237.41"
+        "42.101.56.41",
+        "42.81.31.41",
+        "49.67.74.41",
+        "58.216.61.41",
+        "58.222.20.41"
       ],
       "countries": [
         "CN"
@@ -945,7 +977,7 @@
     },
     "h5.vpad.net": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "43.142.21.103"
@@ -956,7 +988,7 @@
     },
     "hm-img.hdstfb.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "111.174.12.113",
@@ -975,7 +1007,7 @@
     },
     "i.gridsumdissector.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "119.3.221.196",
@@ -988,7 +1020,7 @@
     },
     "i.kejet.net": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "115.190.44.84"
@@ -999,7 +1031,7 @@
     },
     "id6.me": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "42.123.76.150",
@@ -1011,7 +1043,7 @@
     },
     "ihis.fugao.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "8.139.72.62"
@@ -1022,7 +1054,7 @@
     },
     "image.sandstar.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "49.232.184.62"
@@ -1032,27 +1064,25 @@
       ]
     },
     "images.hujiayi.com": {
-      "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
-      "last_result": "has_cn_ipv4",
-      "ips": [
-        "1.56.98.184",
-        "211.93.211.158",
-        "218.61.116.105",
-        "219.155.150.177",
-        "221.204.15.51",
-        "58.20.197.187"
-      ],
-      "countries": [
-        "CN"
-      ]
+      "failures": 1,
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
+      "last_result": "dns_error:OSError",
+      "ips": [],
+      "countries": []
     },
     "img-dop-test.tcc-cloud.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
-        "121.29.9.35"
+        "103.78.127.165",
+        "103.78.127.166",
+        "103.78.127.167",
+        "103.78.127.168",
+        "103.78.127.169",
+        "103.78.127.170",
+        "103.78.127.171",
+        "103.78.127.172"
       ],
       "countries": [
         "CN"
@@ -1060,17 +1090,17 @@
     },
     "img.adanxing.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
-        "106.225.243.190",
-        "106.225.243.193",
-        "106.225.243.194",
-        "106.225.243.195",
-        "106.225.243.197",
-        "106.225.243.198",
-        "106.225.243.199",
-        "106.225.243.200"
+        "182.40.141.54",
+        "182.40.141.55",
+        "182.40.141.56",
+        "182.40.141.57",
+        "182.40.141.58",
+        "182.40.141.59",
+        "182.40.141.60",
+        "182.40.141.61"
       ],
       "countries": [
         "CN"
@@ -1078,10 +1108,10 @@
     },
     "imghs.peixunxuexiao.org": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
-        "61.241.13.25"
+        "111.48.71.69"
       ],
       "countries": [
         "CN"
@@ -1089,11 +1119,16 @@
     },
     "init-china.itunes-apple.com.akadns.net": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
-        "106.225.246.26",
-        "171.109.103.135"
+        "113.96.147.55",
+        "125.89.169.10",
+        "125.89.170.1",
+        "125.89.170.129",
+        "221.204.54.65",
+        "223.109.243.161",
+        "223.109.243.2"
       ],
       "countries": [
         "CN"
@@ -1101,7 +1136,7 @@
     },
     "inland-media.lzgame.top": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "114.117.136.36"
@@ -1112,7 +1147,7 @@
     },
     "ipinyou.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "124.251.13.6"
@@ -1123,17 +1158,17 @@
     },
     "jf.jifenqy.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
-        "58.30.205.19",
-        "58.30.205.20",
-        "58.30.205.31",
-        "58.30.205.32",
-        "58.30.205.33",
-        "58.30.205.34",
-        "58.30.205.35",
-        "58.30.205.36"
+        "180.163.147.83",
+        "180.163.147.84",
+        "180.163.147.85",
+        "180.163.147.86",
+        "180.163.147.87",
+        "180.163.147.88",
+        "180.163.147.89",
+        "180.163.147.90"
       ],
       "countries": [
         "CN"
@@ -1141,7 +1176,7 @@
     },
     "jf.yihaoxing888.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "120.78.19.227"
@@ -1150,9 +1185,20 @@
         "CN"
       ]
     },
+    "jh-gateway.haoxiny.com": {
+      "failures": 0,
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
+      "last_result": "has_cn_ipv4",
+      "ips": [
+        "47.101.237.23"
+      ],
+      "countries": [
+        "CN"
+      ]
+    },
     "jic.talkingdata.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "115.190.54.158",
@@ -1164,7 +1210,7 @@
     },
     "jpush.io": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "139.9.134.142"
@@ -1175,7 +1221,7 @@
     },
     "jsccbcc.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "122.112.192.104"
@@ -1186,7 +1232,7 @@
     },
     "jsjnsw.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "61.177.133.157"
@@ -1197,7 +1243,7 @@
     },
     "jump.adworker.top": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "111.0.43.38"
@@ -1208,7 +1254,7 @@
     },
     "jumpvg.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "49.232.238.178"
@@ -1219,7 +1265,7 @@
     },
     "juyoufuli.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "82.157.152.92"
@@ -1230,11 +1276,11 @@
     },
     "kfws.xeqyy.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
-        "120.221.247.76",
-        "36.158.195.201"
+        "39.185.250.201",
+        "39.185.250.211"
       ],
       "countries": [
         "CN"
@@ -1242,7 +1288,7 @@
     },
     "kiwiot.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "47.110.88.173"
@@ -1253,7 +1299,7 @@
     },
     "kuaishou.httpdns.pro": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "103.102.202.124",
@@ -1267,7 +1313,7 @@
     },
     "kwicdn.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "47.110.88.173"
@@ -1278,7 +1324,7 @@
     },
     "lanjiemao.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "152.136.125.107"
@@ -1289,7 +1335,7 @@
     },
     "lkuya.fjfyfghgygjk.live": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "45.117.11.42"
@@ -1300,7 +1346,7 @@
     },
     "log.umsns.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "59.82.112.112",
@@ -1322,7 +1368,7 @@
     },
     "m.kejet.net": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "222.186.19.213",
@@ -1334,10 +1380,10 @@
     },
     "magellan.alimama.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
-        "203.119.213.89"
+        "203.119.238.221"
       ],
       "countries": [
         "CN"
@@ -1345,7 +1391,7 @@
     },
     "mall.cu-sc.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "116.181.19.3"
@@ -1356,7 +1402,7 @@
     },
     "mankegst.fun": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "139.199.172.106"
@@ -1367,7 +1413,7 @@
     },
     "mediav.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "101.91.111.13"
@@ -1378,13 +1424,17 @@
     },
     "mesu-china.apple.com.akadns.net": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
-        "111.1.56.68",
-        "112.92.61.2",
-        "218.92.226.151",
-        "223.109.243.1"
+        "218.61.63.100",
+        "218.61.63.101",
+        "218.61.63.102",
+        "218.61.63.103",
+        "218.61.63.104",
+        "218.61.63.105",
+        "218.61.63.106",
+        "218.61.63.107"
       ],
       "countries": [
         "CN"
@@ -1392,7 +1442,7 @@
     },
     "miaozhen.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "120.53.77.203"
@@ -1403,7 +1453,7 @@
     },
     "mingya.pub": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "8.160.171.18"
@@ -1414,7 +1464,7 @@
     },
     "mlw.beidoupv.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "47.104.4.55"
@@ -1425,7 +1475,7 @@
     },
     "mob.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "60.188.7.57"
@@ -1436,17 +1486,16 @@
     },
     "mpcfg.fancydsp.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
-        "220.181.171.115",
-        "220.181.171.116",
-        "220.181.171.66",
-        "220.181.171.67",
-        "220.181.171.68",
-        "220.181.171.69",
-        "220.181.171.70",
-        "220.181.171.71"
+        "58.19.21.184",
+        "58.19.21.185",
+        "58.19.21.186",
+        "58.19.21.187",
+        "58.19.21.188",
+        "58.19.21.189",
+        "58.19.21.192"
       ],
       "countries": [
         "CN"
@@ -1454,7 +1503,7 @@
     },
     "norglo.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "39.106.45.111"
@@ -1465,7 +1514,7 @@
     },
     "notify-svc-main-r2.whinbrook.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "120.72.61.68",
@@ -1481,10 +1530,17 @@
     },
     "nx-store-safe.nuanxinhm.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
-        "113.113.100.50"
+        "222.192.187.27",
+        "222.192.187.28",
+        "222.192.187.29",
+        "222.192.187.30",
+        "222.192.187.31",
+        "222.192.187.32",
+        "222.192.187.33",
+        "222.192.187.42"
       ],
       "countries": [
         "CN"
@@ -1492,7 +1548,7 @@
     },
     "olocn.fun": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "122.193.197.112"
@@ -1503,7 +1559,7 @@
     },
     "open-v1.cdyunzhanxinxi.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "112.124.58.148"
@@ -1514,7 +1570,7 @@
     },
     "openapi.digitalinwest.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "123.60.100.71"
@@ -1525,7 +1581,7 @@
     },
     "ottcn.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "106.55.120.91",
@@ -1537,7 +1593,7 @@
     },
     "p66-ad.adkwai.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "218.12.77.93",
@@ -1553,7 +1609,7 @@
     },
     "pass-api.ibtmap.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "112.74.56.46",
@@ -1565,7 +1621,7 @@
     },
     "pay.cu-sc.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "116.181.19.3"
@@ -1576,7 +1632,7 @@
     },
     "pcmanager.api.mc.microsoft.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "163.228.230.58"
@@ -1587,7 +1643,7 @@
     },
     "pepe3.jielixinxi.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "175.178.60.32"
@@ -1598,10 +1654,9 @@
     },
     "pfotoo.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
-        "119.39.203.131",
         "123.6.37.177",
         "123.6.40.119",
         "221.204.18.218"
@@ -1610,9 +1665,34 @@
         "CN"
       ]
     },
+    "pgdt.ugdtimg.com": {
+      "failures": 0,
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
+      "last_result": "has_cn_ipv4",
+      "ips": [
+        "1.62.64.109",
+        "101.72.192.121",
+        "101.72.192.67",
+        "112.95.5.228",
+        "116.162.169.97",
+        "116.162.172.68",
+        "119.167.147.51",
+        "121.29.3.105",
+        "122.191.111.54",
+        "123.234.2.103",
+        "175.43.203.50",
+        "218.61.165.132",
+        "218.61.165.133",
+        "42.231.138.54",
+        "58.144.227.60"
+      ],
+      "countries": [
+        "CN"
+      ]
+    },
     "presale.jhtsoft.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "118.178.60.152"
@@ -1623,7 +1703,7 @@
     },
     "psp.tcc-cloud.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "120.78.68.105"
@@ -1634,7 +1714,7 @@
     },
     "pureniox.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "39.106.45.111"
@@ -1645,10 +1725,15 @@
     },
     "px.effirst.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
-        "111.63.205.165"
+        "106.8.136.187",
+        "106.8.139.123",
+        "106.8.139.144",
+        "106.8.139.148",
+        "106.8.139.15",
+        "106.8.139.29"
       ],
       "countries": [
         "CN"
@@ -1656,7 +1741,7 @@
     },
     "qmimage.wizarpos.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "118.178.60.158"
@@ -1667,11 +1752,21 @@
     },
     "qzs.gdtimg.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
+        "101.72.248.60",
+        "116.131.226.149",
+        "116.153.42.50",
         "122.188.44.139",
-        "124.95.136.140"
+        "122.188.45.51",
+        "122.189.225.76",
+        "122.193.250.66",
+        "123.6.42.122",
+        "218.61.165.129",
+        "42.236.90.180",
+        "42.4.56.186",
+        "59.83.212.226"
       ],
       "countries": [
         "CN"
@@ -1679,7 +1774,7 @@
     },
     "reach-life.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "47.101.238.217"
@@ -1690,7 +1785,7 @@
     },
     "read.pmthinking.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "47.107.166.187"
@@ -1701,10 +1796,10 @@
     },
     "res.zwhzbj.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
-        "111.26.45.177"
+        "106.227.22.5"
       ],
       "countries": [
         "CN"
@@ -1712,10 +1807,17 @@
     },
     "resource.zwhzbj.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
-        "111.62.97.180"
+        "218.244.8.21",
+        "218.244.8.22",
+        "218.244.8.23",
+        "218.244.8.24",
+        "218.244.8.25",
+        "218.244.8.26",
+        "218.244.8.27",
+        "218.244.8.28"
       ],
       "countries": [
         "CN"
@@ -1723,7 +1825,7 @@
     },
     "roboimg.mybaiqiu.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "122.228.207.51",
@@ -1736,7 +1838,7 @@
     },
     "rumt-zh.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "113.240.76.236",
@@ -1748,7 +1850,7 @@
     },
     "sciencewalk.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "115.223.9.113",
@@ -1770,7 +1872,7 @@
     },
     "sdk-cfg.adx.adwangmai.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "43.180.207.51"
@@ -1781,7 +1883,7 @@
     },
     "sdk.51.la": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "106.74.32.242",
@@ -1799,7 +1901,7 @@
     },
     "sdk.adx.adwangmai.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "43.180.207.102",
@@ -1811,7 +1913,7 @@
     },
     "sdk.open.phone.igexin.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "115.227.15.68",
@@ -1832,7 +1934,7 @@
     },
     "sdk.open.talk.getui.net": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "115.236.96.95"
@@ -1843,7 +1945,7 @@
     },
     "sdk.open.talk.igexin.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "115.236.96.95"
@@ -1854,7 +1956,7 @@
     },
     "sfjf.seaskysh.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "180.163.98.107"
@@ -1865,7 +1967,7 @@
     },
     "shbnrj.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "139.196.199.129"
@@ -1874,12 +1976,23 @@
         "CN"
       ]
     },
-    "snssdk.com": {
+    "skycrane-oss.haoxiny.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
-        "122.14.229.128"
+        "218.244.8.47"
+      ],
+      "countries": [
+        "CN"
+      ]
+    },
+    "snssdk.com": {
+      "failures": 0,
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
+      "last_result": "has_cn_ipv4",
+      "ips": [
+        "122.14.229.127"
       ],
       "countries": [
         "CN"
@@ -1887,7 +2000,7 @@
     },
     "sourl.co": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "8.153.70.4"
@@ -1898,7 +2011,7 @@
     },
     "ssp.1rtb.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "106.75.39.16",
@@ -1911,18 +2024,18 @@
       ]
     },
     "static.ainfinit.com": {
-      "failures": 1,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "failures": 2,
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "no_cn_ipv4",
       "ips": [
-        "8.25.82.224",
-        "8.25.82.225",
-        "8.25.82.226",
-        "8.25.82.227",
-        "8.25.82.228",
-        "8.25.82.229",
-        "8.25.82.230",
-        "8.25.82.231"
+        "163.181.246.189",
+        "163.181.246.191",
+        "163.181.246.192",
+        "163.181.246.193",
+        "163.181.246.194",
+        "163.181.246.195",
+        "163.181.246.222",
+        "163.181.246.254"
       ],
       "countries": [
         "NON_CN"
@@ -1930,17 +2043,17 @@
     },
     "static.codefuture.top": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
-        "180.163.147.83",
-        "180.163.147.84",
-        "180.163.147.85",
-        "180.163.147.86",
-        "180.163.147.87",
-        "180.163.147.88",
-        "180.163.147.89",
-        "180.163.147.90"
+        "219.153.157.100",
+        "219.153.157.101",
+        "219.153.157.102",
+        "219.153.157.103",
+        "219.153.157.104",
+        "219.153.157.105",
+        "219.153.157.106",
+        "219.153.157.107"
       ],
       "countries": [
         "CN"
@@ -1948,7 +2061,7 @@
     },
     "static.iottop.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "47.109.60.128"
@@ -1959,7 +2072,7 @@
     },
     "static.jlcarshome.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "118.178.60.70"
@@ -1970,7 +2083,7 @@
     },
     "statics.adanxing.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "8.141.122.82"
@@ -1981,7 +2094,7 @@
     },
     "stats-sdk.tange365.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "47.106.172.2"
@@ -1991,24 +2104,15 @@
       ]
     },
     "stream.hujiayi.com": {
-      "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
-      "last_result": "has_cn_ipv4",
-      "ips": [
-        "1.56.98.184",
-        "211.93.211.158",
-        "218.61.116.105",
-        "219.155.150.177",
-        "221.204.15.51",
-        "58.20.197.187"
-      ],
-      "countries": [
-        "CN"
-      ]
+      "failures": 1,
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
+      "last_result": "dns_error:OSError",
+      "ips": [],
+      "countries": []
     },
     "stun.smartgslb.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "139.224.233.67"
@@ -2019,7 +2123,7 @@
     },
     "tanx.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "203.119.212.9",
@@ -2033,7 +2137,7 @@
     },
     "tapdb.net": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "39.106.166.68"
@@ -2044,7 +2148,7 @@
     },
     "tcp-gateway.detailroi.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "140.179.157.63"
@@ -2055,7 +2159,7 @@
     },
     "tcp-rule.detailroi.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "54.223.104.92"
@@ -2066,7 +2170,7 @@
     },
     "tdsdk-ip6.xdrig.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "101.126.47.111",
@@ -2078,7 +2182,7 @@
     },
     "techown.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "182.92.72.149"
@@ -2089,7 +2193,7 @@
     },
     "tj-pod3-smp-device.gcsis-apple.com.akadns.net": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "47.93.173.229"
@@ -2100,15 +2204,15 @@
     },
     "toblog.ctobsnssdk.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
-        "111.47.224.50",
-        "111.47.224.51",
-        "111.47.224.52",
-        "111.47.224.53",
-        "111.47.224.54",
-        "111.47.224.55"
+        "1.195.218.84",
+        "1.195.218.85",
+        "1.195.218.86",
+        "1.195.218.87",
+        "1.195.218.88",
+        "1.195.218.89"
       ],
       "countries": [
         "CN"
@@ -2116,7 +2220,7 @@
     },
     "toushibao.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "49.4.79.50"
@@ -2127,7 +2231,7 @@
     },
     "tp.dzhsq.top": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "116.211.128.118",
@@ -2139,7 +2243,7 @@
     },
     "tqiot.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "39.108.131.246"
@@ -2150,7 +2254,7 @@
     },
     "tr.medproad.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "39.106.81.43",
@@ -2165,7 +2269,7 @@
     },
     "trace.aqyad.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "39.156.121.83"
@@ -2176,7 +2280,7 @@
     },
     "ukey.godimage.mobi": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "39.108.114.255"
@@ -2187,17 +2291,17 @@
     },
     "ulk.alimama.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
-        "219.153.156.74",
-        "219.153.156.75",
-        "219.153.156.76",
-        "219.153.156.77",
-        "219.153.156.78",
-        "219.153.156.79",
-        "219.153.156.80",
-        "219.153.156.81"
+        "220.181.187.51",
+        "220.181.187.52",
+        "220.181.187.53",
+        "220.181.187.54",
+        "220.181.187.55",
+        "220.181.187.56",
+        "220.181.187.57",
+        "220.181.187.58"
       ],
       "countries": [
         "CN"
@@ -2205,7 +2309,7 @@
     },
     "umami.weichen.ink": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "49.235.31.77"
@@ -2216,7 +2320,7 @@
     },
     "umdc.aliapp.org": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "59.82.120.143",
@@ -2228,10 +2332,10 @@
     },
     "umini.shujupie.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
-        "58.221.74.136"
+        "223.109.197.8"
       ],
       "countries": [
         "CN"
@@ -2239,7 +2343,7 @@
     },
     "v26-vllq-adp3-u1.onewsvod.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "39.135.145.98",
@@ -2261,7 +2365,7 @@
     },
     "veodiayg.tj9tuirqy.w150e.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "14.29.101.160",
@@ -2274,7 +2378,7 @@
     },
     "wecom.saierwh.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "121.43.248.49",
@@ -2286,7 +2390,7 @@
     },
     "weichen.ink": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "49.235.31.77"
@@ -2297,7 +2401,7 @@
     },
     "wkbrs1.tingyun.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "120.53.133.217",
@@ -2309,7 +2413,7 @@
     },
     "wm2.haoniuu3.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "47.106.12.120"
@@ -2320,7 +2424,7 @@
     },
     "wm3.haoniuu3.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "47.106.12.120"
@@ -2331,7 +2435,7 @@
     },
     "woodpecker.dui88.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "101.37.243.106"
@@ -2342,7 +2446,7 @@
     },
     "ws.zhizhengce.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "182.92.107.67"
@@ -2353,7 +2457,7 @@
     },
     "wss.expo-nc.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "59.110.247.107"
@@ -2364,7 +2468,7 @@
     },
     "wssapi.expo-nc.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "59.110.247.107"
@@ -2375,7 +2479,7 @@
     },
     "www.citbao.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "47.111.208.129"
@@ -2386,7 +2490,7 @@
     },
     "www.doc8.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "175.24.164.219"
@@ -2397,7 +2501,7 @@
     },
     "www.fuxing360.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "39.107.196.201"
@@ -2408,7 +2512,7 @@
     },
     "www.hcare360.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "39.107.196.201"
@@ -2419,7 +2523,7 @@
     },
     "www.jinqiaosports.top": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "47.97.22.208"
@@ -2430,7 +2534,7 @@
     },
     "www.jlcarshome.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "116.198.219.207"
@@ -2441,7 +2545,7 @@
     },
     "www.labx-adm.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "8.133.4.164"
@@ -2452,7 +2556,7 @@
     },
     "www.lemanchina.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "59.110.14.113"
@@ -2463,7 +2567,7 @@
     },
     "www.pangolin-dsp-toutiao.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "122.14.229.11",
@@ -2475,7 +2579,7 @@
     },
     "www.pmthinking.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "47.107.166.187"
@@ -2486,10 +2590,17 @@
     },
     "www.sammylab.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
-        "111.31.66.43"
+        "58.205.209.132",
+        "58.205.209.133",
+        "58.205.209.134",
+        "58.205.209.135",
+        "58.205.209.136",
+        "58.205.209.137",
+        "58.205.209.138",
+        "58.205.209.139"
       ],
       "countries": [
         "CN"
@@ -2497,7 +2608,7 @@
     },
     "www.wsiechina.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "47.101.28.251"
@@ -2508,7 +2619,7 @@
     },
     "www.xingxingyuan.net": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "8.134.118.210"
@@ -2519,7 +2630,7 @@
     },
     "wx.hzdongcheng.net": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "116.62.144.109"
@@ -2530,7 +2641,7 @@
     },
     "wx.sijiyoufu.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "47.100.122.233"
@@ -2541,7 +2652,7 @@
     },
     "wxapp-ws.zwhzbj.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "123.56.237.53"
@@ -2552,17 +2663,17 @@
     },
     "xfysystemcdn.peixunxuexiao.org": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
-        "45.115.202.37",
-        "45.115.202.38",
-        "45.115.202.39",
-        "45.115.202.40",
-        "45.115.202.41",
-        "45.115.202.42",
-        "45.115.202.43",
-        "45.115.202.44"
+        "117.126.128.10",
+        "117.126.128.11",
+        "117.126.128.12",
+        "117.126.128.13",
+        "117.126.128.14",
+        "117.126.128.15",
+        "117.126.128.16",
+        "117.126.128.9"
       ],
       "countries": [
         "CN"
@@ -2570,7 +2681,7 @@
     },
     "yitong.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "47.98.179.169"
@@ -2581,7 +2692,7 @@
     },
     "ynuf.aliapp.org": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "124.239.14.252",
@@ -2593,7 +2704,7 @@
     },
     "yongdaapp-gateway.ve-link.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "47.96.193.124"
@@ -2604,7 +2715,7 @@
     },
     "ys.haoniu2.com": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "122.228.207.51",
@@ -2622,7 +2733,7 @@
     },
     "yumao.puata.info": {
       "failures": 0,
-      "last_checked": "2026-12-07T01:15:26.552746+00:00",
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
       "last_result": "has_cn_ipv4",
       "ips": [
         "114.112.215.135",
@@ -2634,6 +2745,22 @@
       ],
       "countries": [
         "CN"
+      ]
+    },
+    "lzm2018.top": {
+      "failures": 0,
+      "last_checked": "2026-12-14T08:37:17.232287+00:00",
+      "last_result": "consolidated_subdomains",
+      "ips": [
+        "211.149.145.42"
+      ],
+      "countries": [
+        "CN"
+      ],
+      "consolidated_from": [
+        "nw4r00mipz.lzm2018.top",
+        "x6akneuc.lzm2018.top",
+        "zh128.lzm2018.top"
       ]
     }
   }
