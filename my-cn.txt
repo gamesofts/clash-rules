@@ -172,6 +172,7 @@ static.ainfinit.com
 static.codefuture.top
 static.iottop.com
 static.jlcarshome.com
+static.xinwanqigroup.com
 statics.adanxing.com
 stats-sdk.tange365.com
 stream.hujiayi.com
@@ -220,6 +221,7 @@ www.wsiechina.com
 www.xingxingyuan.net
 wx.hzdongcheng.net
 wx.sijiyoufu.com
+wx.xinwanqigroup.com
 wxapp-ws.zwhzbj.com
 xfysystemcdn.peixunxuexiao.org
 yitong.com
