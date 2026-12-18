@@ -17,6 +17,7 @@ acs-m.securityhg.com
 ad-open2.fancydsp.com
 adinall.com
 admobile.top
+adx-back.funmob.top
 adxvip.com
 aiagx4b3ufju3jb6.nexusedgeio.com
 alipay.bdqimeng88.top
@@ -137,6 +138,7 @@ open-v1.cdyunzhanxinxi.com
 openapi.digitalinwest.com
 ottcn.com
 p66-ad.adkwai.com
+pa.xuyanyl.com
 pass-api.ibtmap.com
 pay.cu-sc.com
 pcmanager.api.mc.microsoft.com
@@ -191,6 +193,7 @@ tp.dzhsq.top
 tqiot.com
 tr.medproad.com
 trace.aqyad.com
+track.yanxinbloom.com
 ukey.godimage.mobi
 ulk.alimama.com
 umami.weichen.ink
