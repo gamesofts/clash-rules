@@ -180,6 +180,7 @@ statics.adanxing.com
 stats-sdk.tange365.com
 stream.hujiayi.com
 stun.smartgslb.com
+talk.bz.getui.net
 tanx.com
 tapdb.net
 tcp-gateway.detailroi.com
