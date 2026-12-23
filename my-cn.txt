@@ -15,10 +15,13 @@ wmzfylgdsz.com
 aaid.uyunad.com
 acs-m.securityhg.com
 ad-open2.fancydsp.com
+ad2.bookniu.com
 adinall.com
+admin.bookniu.com
 admobile.top
 adx-back.funmob.top
 adxvip.com
+ai.hingsen.com
 aiagx4b3ufju3jb6.nexusedgeio.com
 alipay.bdqimeng88.top
 an.kejet.net
@@ -51,8 +54,10 @@ bv.lnk0.com
 bvmlt.top
 c-ido.getui.net
 cdn.1rtb.com
+cdn.bookniu.com
 cdn.saierwh.com
 cjtzn.com
+client.bookniu.com
 cloud.adse.cc
 cmp.zh.cmbchina.com
 cmpassport.com
@@ -124,6 +129,7 @@ lzm2018.top
 m.kejet.net
 magellan.alimama.com
 mall.cu-sc.com
+manage.bookniu.com
 mankegst.fun
 mediav.com
 mesu-china.apple.com.akadns.net
@@ -132,6 +138,7 @@ mingya.pub
 mlw.beidoupv.com
 mob.com
 mpcfg.fancydsp.com
+n5.bookniu.com
 norglo.com
 notify-svc-main-r2.whinbrook.com
 nx-store-safe.nuanxinhm.com
