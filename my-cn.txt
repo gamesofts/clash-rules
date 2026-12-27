@@ -15,9 +15,7 @@ wmzfylgdsz.com
 aaid.uyunad.com
 acs-m.securityhg.com
 ad-open2.fancydsp.com
-ad2.bookniu.com
 adinall.com
-admin.bookniu.com
 admobile.top
 adx-back.funmob.top
 adxvip.com
@@ -48,6 +46,7 @@ bbcgcb.hdftrthjgygjk.live
 bbcgf.fgfdyhjgygjk.live
 beizi.biz
 bianfuli.cfukeji.com
+bookniu.com
 bulantegames.com
 bv.brg0.com
 bv.lnk0.com
@@ -55,10 +54,8 @@ bvmlt.top
 c-ido.getui.net
 ccskmj01.faramita.cloud
 cdn.1rtb.com
-cdn.bookniu.com
 cdn.saierwh.com
 cjtzn.com
-client.bookniu.com
 cloud.adse.cc
 cmp.zh.cmbchina.com
 cmpassport.com
@@ -104,7 +101,6 @@ id6.me
 ido.getui.net
 ihis.fugao.com
 image.sandstar.com
-images.hujiayi.com
 img-dop-test.tcc-cloud.com
 img.adanxing.com
 imghs.peixunxuexiao.org
@@ -133,7 +129,6 @@ lzm2018.top
 m.kejet.net
 magellan.alimama.com
 mall.cu-sc.com
-manage.bookniu.com
 mankegst.fun
 mediav.com
 mesu-china.apple.com.akadns.net
@@ -142,7 +137,6 @@ mingya.pub
 mlw.beidoupv.com
 mob.com
 mpcfg.fancydsp.com
-n5.bookniu.com
 norglo.com
 notify-svc-main-r2.whinbrook.com
 nx-store-safe.nuanxinhm.com
@@ -190,7 +184,6 @@ static.jlcarshome.com
 static.xinwanqigroup.com
 statics.adanxing.com
 stats-sdk.tange365.com
-stream.hujiayi.com
 stun.smartgslb.com
 talk.bz.getui.net
 tanx.com
