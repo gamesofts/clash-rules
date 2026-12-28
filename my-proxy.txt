@@ -1,3 +1,7 @@
-oracle.com
 ip-api.com
 browserleaks.com
+svc.ms
+oracle.com
+oraclecloud.com
+moomoo.com
+futustatic.com
