@@ -3,5 +3,6 @@ browserleaks.com
 svc.ms
 oracle.com
 oraclecloud.com
+futunn.com
 moomoo.com
 futustatic.com
