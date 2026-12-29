@@ -107,6 +107,7 @@ ihis.fugao.com
 image.sandstar.com
 img-dop-test.tcc-cloud.com
 img.adanxing.com
+img.syandata.com
 imghs.peixunxuexiao.org
 init-china.itunes-apple.com.akadns.net
 inland-media.lzgame.top
@@ -141,6 +142,7 @@ mingya.pub
 mlw.beidoupv.com
 mob.com
 mpcfg.fancydsp.com
+newcd.syandata.com
 norglo.com
 notify-svc-main-r2.whinbrook.com
 nx-store-safe.nuanxinhm.com
